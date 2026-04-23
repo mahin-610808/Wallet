@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সেন্ড মানি - কুইক ক্যাশ</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h1>💸 কুইক ক্যাশ</h1>
+        </div>
+        <div class="nav-menu">
+            <a href="/dashboard" class="nav-link">◀ ড্যাশবোর্ড</a>
+        </div>
+    </nav>
+
+    <div class="transaction-container">
+        <div class="transaction-card">
+            <h2>সেন্ড মানি</h2>
+
+            <div class="current-balance">
+                <small>আপনার ব্যালেন্স</small>
+                <strong id="currentBalance">৳ 0</strong>
+            </div>
+
+            <form id="sendMoneyForm">
+                <div class="form-group">
+                    <label for="toPhone">রিসিভারের নম্বর</label>
+                    <input type="tel" id="toPhone" placeholder="01XXXXXXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">টাকার পরিমাণ</label>
+                    <input type="number" id="amount" placeholder="নূন্যতম ১০ টাকা" min="10" required>
+                </div>
+
+                <div class="fee-info">
+                    <span>লেনদেন ফি:</span>
+                    <strong>৳ 0</strong>
+                </div>
+
+                <div class="total-info">
+                    <span>মোট কেটে নিবে:</span>
+                    <strong id="totalAmount">৳ 0</strong>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">টাকা পাঠান</button>
+            </form>
+        </div>
+    </div>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>

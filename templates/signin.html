@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সাইন ইন - কুইক ক্যাশ</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <h1>💸 কুইক ক্যাশ</h1>
+    </div>
+    <div class="nav-menu">
+      <a href="/" class="nav-link">হোম</a>
+      <a href="/signup" class="nav-link">সাইন আপ</a>
+      <a href="/signin" class="nav-link active">সাইন ইন</a>
+    </div>
+  </nav>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <h2>লগইন করুন</h2>
+      <form id="signinForm">
+        <div class="form-group">
+          <label for="phone">মোবাইল নম্বর</label>
+          <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" required>
+        </div>
+
+        <div class="form-group">
+          <label for="pin">পিন</label>
+          <input type="password" id="pin" name="pin" maxlength="4" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">লগইন করুন</button>
+      </form>
+      <p class="auth-link">একাউন্ট নেই? <a href="/signup">সাইন আপ করুন</a></p>
+    </div>
+  </div>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ড্যাশবোর্ড - কুইক ক্যাশ</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <h1>💸 কুইক ক্যাশ</h1>
+    </div>
+    <div class="nav-menu">
+      <span class="welcome-text" id="welcomeUser"></span>
+      <button onclick="logout()" class="btn-logout">লগআউট</button>
+    </div>
+  </nav>
+
+  <div class="balance-card">
+    <div class="balance-header">
+      <h3>বর্তমান ব্যালেন্স</h3>
+      <button onclick="refreshBalance()" class="btn-refresh">⟳</button>
+    </div>
+    <div class="balance-amount" id="balanceAmount">৳ 0</div>
+    <div class="balance-footer">
+      <small>শেষ আপডেট: <span id="lastUpdate"></span></small>
+    </div>
+  </div>
+
+  <div class="quick-actions">
+    <h2>দ্রুত সেবা</h2>
+    <div class="action-grid">
+      <a href="/send-money" class="action-card">
+        <div class="action-icon">📤</div>
+        <span>সেন্ড মানি</span>
+      </a>
+      <a href="/cashin" class="action-card">
+        <div class="action-icon">💰</div>
+        <span>ক্যাশ ইন</span>
+      </a>
+      <a href="/cashout" class="action-card">
+        <div class="action-icon">💸</div>
+        <span>ক্যাশ আউট</span>
+      </a>
+      <a href="/recharge" class="action-card">
+        <div class="action-icon">📞</div>
+        <span>রিচার্জ</span>
+      </a>
+      <a href="/payment" class="action-card">
+        <div class="action-icon">🛒</div>
+        <span>পেমেন্ট</span>
+      </a>
+      <a href="/profile" class="action-card">
+        <div class="action-icon">👤</div>
+        <span>প্রোফাইল</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="recent-transactions">
+    <h2>সর্বশেষ লেনদেন</h2>
+    <div class="transaction-list" id="transactionList">
+      <div class="transaction-item">
+        <div class="transaction-info">
+          <div class="transaction-type">সেন্ড মানি</div>
+          <div class="transaction-date">আজ, ১০:৩০ AM</div>
+        </div>
+        <div class="transaction-amount negative">-৳ ৫০০</div>
+      </div>
+      <div class="transaction-item">
+        <div class="transaction-info">
+          <div class="transaction-type">ক্যাশ ইন</div>
+          <div class="transaction-date">গতকাল, ০৩:১৫ PM</div>
+        </div>
+        <div class="transaction-amount positive">+৳ ১০০০</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>

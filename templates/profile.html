@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রোফাইল - কুইক ক্যাশ</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h1>💸 কুইক ক্যাশ</h1>
+        </div>
+        <div class="nav-menu">
+            <a href="/dashboard" class="nav-link">◀ ড্যাশবোর্ড</a>
+        </div>
+    </nav>
+
+    <div class="transaction-container">
+        <div class="transaction-card">
+            <h2>আমার প্রোফাইল</h2>
+
+            <div class="profile-info">
+                <div class="info-group">
+                    <label>মোবাইল নম্বর:</label>
+                    <p id="profilePhone"></p>
+                </div>
+
+                <div class="info-group">
+                    <label>বর্তমান ব্যালেন্স:</label>
+                    <p id="profileBalance">৳ 0</p>
+                </div>
+
+                <div class="info-group">
+                    <label>একাউন্ট টাইপ:</label>
+                    <p>পার্সোনাল একাউন্ট</p>
+                </div>
+
+                <div class="info-group">
+                    <label>একাউন্ট খোলার তারিখ:</label>
+                    <p id="accountDate">২০২৪</p>
+                </div>
+            </div>
+
+            <button onclick="logout()" class="btn btn-danger btn-block">লগআউট</button>
+        </div>
+    </div>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>

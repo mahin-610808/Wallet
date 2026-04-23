@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মোবাইল রিচার্জ - কুইক ক্যাশ</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h1>💸 কুইক ক্যাশ</h1>
+        </div>
+        <div class="nav-menu">
+            <a href="/dashboard" class="nav-link">◀ ড্যাশবোর্ড</a>
+        </div>
+    </nav>
+
+    <div class="transaction-container">
+        <div class="transaction-card">
+            <h2>মোবাইল রিচার্জ</h2>
+
+            <div class="current-balance">
+                <small>আপনার ব্যালেন্স</small>
+                <strong id="currentBalance">৳ 0</strong>
+            </div>
+
+            <form id="rechargeForm">
+                <div class="form-group">
+                    <label for="operator">অপারেটর নির্বাচন করুন</label>
+                    <select id="operator" required>
+                        <option value="">সিলেক্ট করুন</option>
+                        <option value="1">গ্রামীণফোন (GP)</option>
+                        <option value="2">রবি (Robi)</option>
+                        <option value="3">এয়ারটেল (Airtel)</option>
+                        <option value="4">টেলিটক (Teletalk)</option>
+                        <option value="5">বাংলালিংক (Banglalink)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobileNumber">মোবাইল নম্বর</label>
+                    <input type="tel" id="mobileNumber" placeholder="01XXXXXXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">টাকার পরিমাণ</label>
+                    <input type="number" id="amount" placeholder="নূন্যতম ১০ টাকা" min="10" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">রিচার্জ করুন</button>
+            </form>
+        </div>
+    </div>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>
